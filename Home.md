@@ -20,9 +20,62 @@ define a dt and max simulation time
 
 optional - define the number of time steps between writing out the positions
 
+for friction - define a constant for friction
 
 **Main Loop**
 
 for each time step
 
-    move the particles
+move the particles by velocity/dt
+
+see if particles are removed by holes
+
+do collision check between particles, change velocities as needed
+
+do collision check with walls, change velocities as needed
+
+if doing friction, lower the end velocities by some proportion of its current value
+
+continue to the next step
+
+## Hole Removal Algorithm
+
+D: separation distance between the center of the hole and the particle
+
+R_hole = radius of the hole
+
+R_particle = radius of the particle
+
+if D + R_particle < R_hole then remove the particle
+
+## Particle Collision Algorithm
+
+[Two-Dimensional Elastic Collision](https://en.wikipedia.org/wiki/Elastic_collision#Two-dimensional)
+
+probably something from here, haven't come up with a solution myself yet
+
+## Wall Collision Algorithm
+
+x_min: x-coordinate of left wall
+
+x_max: x-coordinate of right wall
+
+x_pos: x-coordinate of particle
+
+r: radius of particle
+
+if (x_pos - r) < x_min
+
+or (x_pos + r) > x_max
+
+flip the sign of the velocity in the x direction
+
+## Friction Algorithm
+
+take the velocities after the two collision checks have been done, v_next
+
+v_next = vnext * (1 - friction reduction constant)
+
+with this formula, if the constant was .1, v_next would be reduced by 10%
+
+other formulas can work but should probably be based on their current velocities
