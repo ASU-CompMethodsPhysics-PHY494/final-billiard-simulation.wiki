@@ -4,25 +4,25 @@
 
 ## Very Rough Code Structure
 
-**Initial Conditions** \
+**Initial Conditions**
 
-define the boundaries for the walls (just a rectangle at least for the start to make it easier) \
+define the boundaries for the walls (just a rectangle at least for the start to make it easier)
 
-positions and radii of the holes \
+positions and radii of the holes
 
-set up the initial positions for all particles and give them each a mass and radius \
+set up the initial positions for all particles and give them each a mass and radius
 
-give at least one particle an initial velocity \
+give at least one particle an initial velocity
 
-**Other Values** \
+**Other Values**
 
-define a dt and max simulation time \
+define a dt and max simulation time
 
-optional - define the number of time steps between writing out the positions \
+optional - define the number of time steps between writing out the positions
 
 
-**Main Loop** \
+**Main Loop**
 
-for each time step \
+for each time step
 
-    move the particles \
+    move the particles
