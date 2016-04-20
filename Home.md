@@ -22,6 +22,20 @@ optional - define the number of time steps between writing out the positions
 
 for friction - define a constant for friction
 
+**Some Specific Values**
+
+For my pool table at home (average home size)
+   Table is 1 x 2 meters
+   Hole Diameter - approx. 4.75 inches (about the diameter of two balls)
+
+Ball Diameter - approx 2.25 inches
+Ball Mass - 6 oz
+
+Coefficient of Friction for rolling ball - approx. 0.01
+
+Speed of Break (ie hitting the initial ball into the pyramid of balls) - 20-25 mph
+Average Shot Afterwards - 7-8 mph
+
 **Main Loop**
 
 for each time step
