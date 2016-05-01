@@ -1,6 +1,7 @@
 ## Due Dates
-#### 4/29 - Abstract and Contributions
-#### 5/01 - Poster PDF Due
+#### 5/03 - Abstract and Contributions
+#### 5/04 - Poster PDF Due
+#### 5/05 - Presentation
 
 ## Very Rough Code Structure
 
